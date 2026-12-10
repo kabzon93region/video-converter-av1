@@ -1,0 +1,2 @@
+# Linux headless runtime. FFmpeg/ffprobe and NVIDIA drivers are external.
+loguru==0.7.3

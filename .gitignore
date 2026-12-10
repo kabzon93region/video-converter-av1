@@ -1,0 +1,18 @@
+# Visual Studio 2015 user specific files
+build/*
+dist/*
+logs/*
+vo_venv/*
+__pycache__/*
+
+# Binary Files
+.cursorignore
+.gitattributes
+.gitignore
+vo.spec
+requirements_my.cmd
+requirements_my.txt
+
+# Test work directories and generated evidence
+tests/_work/
+tasks/evidence/
